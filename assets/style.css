@@ -1,0 +1,31 @@
+html {
+  scroll-padding-top: 88px;
+}
+
+body {
+  background-color: #f4f6fa;
+}
+
+.navbar.sticky-top {
+  z-index: 1030;
+}
+
+.card {
+  border: 0;
+  box-shadow: 0 4px 14px rgba(31, 56, 100, 0.08);
+}
+
+.table th,
+.table td {
+  vertical-align: middle;
+}
+
+.page-hero {
+  background: linear-gradient(135deg, #1f3864, #2f5597);
+  color: #ffffff;
+  border-radius: 1rem;
+}
+
+.page-hero .lead {
+  color: #dce6f5;
+}

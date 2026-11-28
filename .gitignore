@@ -1,0 +1,10 @@
+# Sistem operasi
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Log & file sementara
+*.log
